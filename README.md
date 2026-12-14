@@ -11,6 +11,17 @@ My solutions for the database tasks in a full-stack development course. Written 
 - `task3-1.sql` - query practice on a store database (filtering, sorting, grouping, TOP)
 - `task3-2.sql` - CompanyDB schema with constraints and foreign keys
 
+## Skills demonstrated
+
+| Topic | Examples |
+| :--- | :--- |
+| Relational modeling | Departments, employees, projects and dependents |
+| Data integrity | Primary keys, foreign keys, composite keys and referential constraints |
+| Relationships | A self-referencing employee supervisor and a many-to-many employee/project junction table |
+| Querying | `WHERE`, `LIKE`, `TOP`, `ORDER BY`, `GROUP BY`, `HAVING` and aggregate functions |
+
+For the company schema, start with [`task2-3.sql`](task2-3.sql) or [`task3-2.sql`](task3-2.sql). For store queries, see [`task3-1.sql`](task3-1.sql).
+
 ## How to run
 
 Open a .sql file in SQL Server Management Studio or Azure Data Studio and run it. Each script starts with `USE <database>` and creates its own tables.
