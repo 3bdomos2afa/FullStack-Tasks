@@ -1,5 +1,7 @@
 # Full-Stack Course - Database Tasks
 
+> [Illustrated case study](https://github.com/3bdomos2afa/3bdomos2afa/blob/main/work/sql-server.md): what the project does, implementation choices and links into the source.
+
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat) ![T--SQL](https://img.shields.io/badge/T--SQL-4479A1?style=flat) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 My solutions for the database tasks in a full-stack development course. Written in T-SQL for SQL Server.
